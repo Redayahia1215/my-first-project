@@ -3,6 +3,9 @@
     margin: 0;
     box-sizing: border-box;
 }
+h2{
+ color: rgb(102, 0, 48);
+}
 /* section 1*/
 .home{
     width: 100%;
@@ -241,7 +244,7 @@ margin-left: 20px;
 /* section 2*/
 .welcome-title{
     text-align: center;
-      color: #000000;
+    
     
     font-size: 45px;
     text-transform:capitalize;
@@ -979,7 +982,7 @@ transition: 1s;
   top: 0;
   left: 0;
 
- background-color:   rgba(219, 173, 120, 0.5);
+ background-color:  rgba(228, 159, 159, 0.5);
  opacity: 0;
   z-index: -1;
 
@@ -1038,7 +1041,7 @@ transition: 1s;
 .ourteam-info-p{
   color: #3b1e1e;
    margin: 10px 0 ;
-  text-transform: uppercase;
+  text-transform: capitalize;
   position: relative;
   top: 10;
 }
@@ -1168,6 +1171,27 @@ transition: 1s;
   border-radius: 5px;
   transition: 0.3s;
 }
+
+
+.news-card a:hover {
+  background: #ffa7a7;
+  color: #fff;
+}
+.news-card button{
+  height: 40px;
+  display: inline-block;
+  color: rgb(216, 1, 101);
+  text-decoration: none;
+  font-weight: bold;
+  border: 1px solid #ffa7a7;
+  padding: 6px 14px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+.news-card button:hover {
+  background: #ffa7a7;
+  color: #fff;
+}
 .news-card img{
   background-size: cover;
   background-position: center;
@@ -1175,10 +1199,7 @@ transition: 1s;
   
 }
 
-.news-card a:hover {
-  background: #ffa7a7;
-  color: #fff;
-}
+
 
 
 .news-card:hover span,
@@ -1197,7 +1218,7 @@ transition: 1s;
 .end-container {
   text-align: center;
   padding: 40px 20px;
-  background-color: #d4c4ab;
+  background-color: #ffd8d8;
   clear: both;
   height: 400px;
   margin-top: 90px;
